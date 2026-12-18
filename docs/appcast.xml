@@ -6,6 +6,24 @@
     <description>Nabız updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.3</title>
+      <pubDate>Fri, 18 Dec 2026 12:18:50 GMT</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Nabız now catches processes that keep the CPU busy nonstop, such as a system service stuck in a loop. When one has kept a core busy without a break for 10 minutes, you get a notification saying what it is and how long it has been at it. It also shows under Busy nonstop in the panel. Nabız checks once a minute, with the panel closed too, so a Mac left on for days is covered.
+- Services that are safe to end, such as CoreDeviceService and remotepairingd when they keep looking for an iPhone that is out of reach, get a Restart button. macOS starts them again when they are needed.
+- The app you are using is left out while you are at the Mac, so a build or a video does not set it off. Kernel load, virtual machines and simulators are left out too.
+- Settings has a new Processes busy nonstop section: warn after 10 minutes, 30 minutes or 1 hour, or turn the notifications off.
+- Clicking a Nabız notification opens the panel.
+
+Signed with Developer ID and notarized by Apple.
+]]></description>
+      <sparkle:fullReleaseNotesLink>https://github.com/alicinaroglu/nabiz/releases</sparkle:fullReleaseNotesLink>
+      <enclosure url="https://github.com/alicinaroglu/nabiz/releases/download/v1.3/Nabiz.dmg" sparkle:edSignature="ZxysiXUVwNzrYkoViAXAvxd1epb8CdSZkVgsN56owySV/pVsMxrurLXTQIH0I42+9V8bRKQaB68Po36x5LI1BQ==" length="2488138" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.2</title>
       <pubDate>Mon, 12 Oct 2026 21:07:12 GMT</pubDate>
       <sparkle:version>17</sparkle:version>

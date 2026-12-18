@@ -37,6 +37,7 @@ Requires macOS 14 or later. Temperatures need Apple Silicon; everything else als
 - Free space on every local volume, external disks included
 - Average and hottest chip temperature, SSD temperature, and the macOS thermal state
 - Every booted simulator with its memory and uptime, a Shut Down button, and an "Idle" badge (plus an optional notification) when it has done nothing for a while
+- Processes that keep a CPU core busy nonstop, such as a system service stuck in a loop, with a notification after 10 minutes (adjustable) and a Restart button for the macOS services that are safe to end
 - The busiest processes, grouped by owner:
   - every process inside an iOS or tvOS simulator is grouped under that simulator's name, along with the disk image reads that feed it
   - app helpers are grouped under their app: "Code Helper (Plugin)" counts as Visual Studio Code, a virtual machine as the app that started it
@@ -44,7 +45,7 @@ Requires macOS 14 or later. Temperatures need Apple Silicon; everything else als
   - common system services get a one-line explanation (`mds_stores`, `WindowServer`, `kernel_task` and others)
   - click a line to see what it is made of: a browser's tabs, GPU and extensions (and whether one tab is doing the work), an Electron app's windows and Node.js processes, each compiler in an Xcode build, Node.js processes by the script they run
 
-Settings choose the menu bar columns, free space or percent used for the disk, °C or °F, and the refresh interval. English and Turkish.
+Settings choose the menu bar columns, free space or percent used for the disk, °C or °F, the refresh interval, and when to warn about idle simulators and busy processes. English and Turkish.
 
 ## Privacy
 
